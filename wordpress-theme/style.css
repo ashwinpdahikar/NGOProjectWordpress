@@ -1,0 +1,28 @@
+/*
+Theme Name: National CRS
+Description: WordPress theme for National Child Relief Services
+Version: 1.0
+Author: Converted from static HTML
+*/
+
+/* Import existing styles */
+@import url('assets/css/bootstrap.min.css');
+@import url('assets/css/jquery-ui.min.css');
+@import url('assets/css/animate.css');
+@import url('assets/css/css-plugin-collections.css');
+@import url('assets/css/menuzord-skins/menuzord-rounded-boxed.css');
+@import url('assets/css/style-main.css');
+@import url('assets/css/preloader.css');
+@import url('assets/css/custom-bootstrap-margin-padding.css');
+@import url('assets/css/responsive.css');
+@import url('assets/css/colors/theme-skin-orange.css');
+
+.fts-top {
+    border: 2px solid #e50b7b;
+    border-radius: 20px;
+    font-size: 16px !important;
+    font-weight: 700;
+}
+.team-info span.btn.btn-primary.btn-sm {
+    background: #f26522;
+}
